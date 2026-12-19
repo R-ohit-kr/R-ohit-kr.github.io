@@ -1,0 +1,1 @@
+import{_ as e}from"./index-E3Uf-tCo.js";var t=e();function n({title:e,description:n}){return t.jsxs(t.Fragment,{children:[t.jsx(`title`,{children:e}),t.jsx(`meta`,{name:`description`,content:n})]})}export{n as t};

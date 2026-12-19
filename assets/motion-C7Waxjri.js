@@ -1,0 +1,1 @@
+var e={x:0,y:0};typeof window<`u`&&window.addEventListener(`pointermove`,t=>{t.pointerType!==`touch`&&(e.x=t.clientX/innerWidth*2-1,e.y=-(t.clientY/innerHeight*2-1))},{passive:!0});var t=(e,t=0,n=1)=>Math.min(n,Math.max(t,e)),n=(e,t,n)=>e+(t-e)*n,r=e=>e*e*(3-2*e),i=(e,t,r,i)=>n(e,t,1-Math.exp(-r*i));export{r as a,e as i,i as n,n as r,t};
