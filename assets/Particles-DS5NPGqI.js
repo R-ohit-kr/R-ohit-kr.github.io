@@ -1,4 +1,4 @@
-import{A as e,a as t,o as n}from"./Stage-CL5eV84f.js";import{S as r,T as i,_ as a}from"./index-E3Uf-tCo.js";import{i as o,n as s}from"./motion-C7Waxjri.js";import{r as c}from"./Instances-NuxCiLER.js";var l=i(r(),1),u=a(),d=`
+import{A as e,a as t,o as n}from"./Stage-Bx_55vEk.js";import{S as r,T as i,_ as a}from"./index-yIwWhV73.js";import{i as o,n as s}from"./motion-C7Waxjri.js";import{r as c}from"./Instances-CL974exx.js";var l=i(r(),1),u=a(),d=`
   uniform float uTime, uSize; uniform vec2 uMouse; uniform float uAspect;
   attribute float aSeed; varying float vA;
   void main() {
